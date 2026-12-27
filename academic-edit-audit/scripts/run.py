@@ -49,6 +49,8 @@ def parser():
     save=option("save","将工作草稿写为正式的 result.json 并读回")
     save.add_argument("draft",nargs="?",type=Path,help="默认工作目录下 draft.json")
     save.add_argument("--replace",action="store_true",help="确认需替换，先在工作目录备份同一案例的旧件")
+    save.add_argument("--fill", nargs=2, action="append", default=[], metavar=("TARGET", "SOURCE"),
+                      help="从已核定的字段、工作文件或已有成品回填。可重复。详见 references/guide.md")
     check=option("check","核对已经落盘的交件")
     for cmd in (save,check):
         cmd.add_argument("--need",action="append",default=[],help="交件目录的非空附件，可重复")

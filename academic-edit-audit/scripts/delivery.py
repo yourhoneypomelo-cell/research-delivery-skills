@@ -208,6 +208,10 @@ def deliver(args,inp,work,out):
         if unresolved(obj):
             index=fetch(inp,work)
             obj=expand(obj,index,refs)
+        reuse = None
+        if getattr(args, "fill", None):
+            from reuse import fill
+            reuse = fill(obj, args.fill, work.parent, out)
     else:
         obj=load(result)
     require(type(obj)is dict and same(obj.get("case_id"),original),"case_id 或类型与原件不符")
@@ -258,6 +262,9 @@ def deliver(args,inp,work,out):
     if mode=="save":
         payload=dict(case_id=original,case_sha256=digest(inp/"case.json"),sha256=current,
                      bindings=refs,artifacts=before)
+        if reuse:
+            payload["derived"] = reuse
+            print("已从指定来源回填", len(reuse["pairs"]), "处。来源文件数", len(reuse["files"]))
         if refs:
             payload["sources"]=index["files"]
         save_text(journal,encode(payload,True)+"\n")
@@ -266,6 +273,11 @@ def deliver(args,inp,work,out):
         note=load(journal)
         require(note.get("sha256")==current,"结果与最后一次 save 不同。请复核最终文件，旧证据记录不能沿用")
         require(note.get("case_sha256")==digest(inp/"case.json"),"案例已变，旧回执失效")
+        if note.get("derived"):
+            from reuse import fill
+            stamps = note["derived"]
+            fill(obj, stamps["pairs"], work.parent, out, verify=stamps["files"])
+            print("已复查回填字段和文件版本。")
         if note.get("sources"):
             require(fetch(inp,work)["files"]==note["sources"],"证据来源版本变化")
         for name,old_sha in note.get("artifacts",[]):
