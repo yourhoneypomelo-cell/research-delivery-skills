@@ -1,0 +1,10 @@
+{
+  "data": "measurements.csv",
+  "kind": "bar", "x": "batch", "group": "run", "y": "mass_mg",
+  "xlabel": "Batch", "ylabel": "Mass", "yunit": "mg",
+  "error": "sd_mg", "error_type": "SD",
+  "colors": {"West": "#006E91", "East": "#C44B21"},
+  "show_values": true, "format": ".1f",
+  "note": "Whiskers show SD. No West record for batch II.",
+  "size_mm": [140, 90], "font_size": 9, "dpi": 300
+}
