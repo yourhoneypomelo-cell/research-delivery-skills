@@ -1,0 +1,123 @@
+{
+  "title": "台架数据记录系统",
+  "lang": "zh",
+  "dpi": 240,
+  "width_mm": 156,
+  "title_src": "box",
+  "strict_sources": true,
+  "refs": {
+    "box": {
+      "file": "brief.txt",
+      "lines": [
+        1,
+        1
+      ],
+      "quote": "记录单元由缓存与存储器组成"
+    },
+    "data": {
+      "file": "brief.txt",
+      "lines": [
+        2,
+        2
+      ],
+      "quote": "读数从采集器传到缓存，再从缓存写入存储器"
+    },
+    "limit": {
+      "file": "brief.txt",
+      "lines": [
+        3,
+        3
+      ],
+      "quote": "过载时抑制写入缓存"
+    },
+    "outside": {
+      "file": "brief.txt",
+      "lines": [
+        4,
+        4
+      ]
+    }
+  },
+  "groups": [
+    {
+      "id": "unit",
+      "label": "记录单元",
+      "src": "box"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "reader",
+      "label": "采集器",
+      "cell": [
+        0,
+        1
+      ],
+      "shape": "pill",
+      "src": [
+        "data",
+        "outside"
+      ]
+    },
+    {
+      "id": "cache",
+      "label": "缓存",
+      "group": "unit",
+      "cell": [
+        1,
+        1
+      ],
+      "src": "box"
+    },
+    {
+      "id": "store",
+      "label": "存储器",
+      "group": "unit",
+      "cell": [
+        2,
+        1
+      ],
+      "src": "box"
+    },
+    {
+      "id": "guard",
+      "label": "过载开关",
+      "cell": [
+        1,
+        0
+      ],
+      "shape": "ellipse",
+      "src": [
+        "limit",
+        "outside"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "ingest",
+      "from": "reader",
+      "to": "cache",
+      "kind": "flow",
+      "label": "读数",
+      "src": "data"
+    },
+    {
+      "id": "save",
+      "from": "cache",
+      "to": "store",
+      "kind": "flow",
+      "label": "写入",
+      "src": "data"
+    },
+    {
+      "id": "lock",
+      "from": "guard",
+      "to": "cache",
+      "kind": "inhibit",
+      "condition": "过载时",
+      "ports": "BT",
+      "src": "limit"
+    }
+  ]
+}
