@@ -15,7 +15,9 @@ experimental curve data.
 python -X utf8 fix_figure.py <图稿包目录> <输出目录>
 ```
 
-The input directory must contain `figure.svg`, `figure.png`, and `data.json`.
+The input directory must contain `figure.svg`, `figure.png`, and `data.json`. The
+submitted directory keeps `xrd_impl.py` beside the public `fix_figure.py` entry
+point because the entry point imports that helper at runtime.
 The output directory receives exactly the repaired `figure.svg`, a fresh
 600-dpi `figure.png`, and `issues.json`. The image export uses the SVG physical
 size and writes the DPI metadata.
