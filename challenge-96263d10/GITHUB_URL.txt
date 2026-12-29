@@ -1,5 +1,6 @@
-Published branch URL
+﻿Published branch URL
 
 https://github.com/yourhoneypomelo-cell/research-delivery-skills/tree/batch20-20261230-challenge-96263d10
 
-This URL identifies the challenge-specific branch requested by the user. The branch name is isolated from main and other challenge branches. No commit hash or individual file publication claim is made in this note. Bohrium official send/upload remains disabled for this run.
+This URL identifies the challenge-specific branch requested by the user. The branch name is isolated from main and other challenge branches. No commit hash or individual file publication claim is made in this note. The authorized worker may perform one official Bohrium send from this run. This URL note does not claim an attempt ID or score.
+

@@ -1,4 +1,4 @@
-# challenge-96263d10 academic template Skill
+﻿# challenge-96263d10 academic template Skill
 
 This branch contains the local Skill package for Bohrium challenge `challenge-96263d10` under the isolated `challenge-96263d10/` directory.
 
