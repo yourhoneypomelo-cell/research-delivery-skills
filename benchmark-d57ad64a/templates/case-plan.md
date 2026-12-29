@@ -1,4 +1,4 @@
-﻿# Case plan worksheet
+# Case plan worksheet
 
 ## Identity
 

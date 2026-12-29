@@ -1,4 +1,4 @@
-﻿# Academic-writing benchmark Skill
+# Academic-writing benchmark Skill
 
 This package contains a generic Skill, reusable templates and an offline result
 validator. It intentionally contains no fixed-case answer, hidden test, score,

@@ -1,4 +1,4 @@
-﻿---
+---
 name: academic-writing-benchmark
 version: 1.0.0
 description: >-

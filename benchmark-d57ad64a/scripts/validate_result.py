@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Offline validation for an academic-writing Skill result."""
 from __future__ import annotations
 import argparse, hashlib, json

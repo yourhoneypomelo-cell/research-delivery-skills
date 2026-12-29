@@ -1,4 +1,4 @@
-﻿# Observable anchor worksheet
+# Observable anchor worksheet
 
 Use one row per criterion. An anchor describes evidence a second reviewer can
 see in the artifact. It must not depend on agreement with a single sample

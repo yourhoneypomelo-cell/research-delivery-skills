@@ -1,4 +1,4 @@
-﻿# 学术写作 Benchmark Skill · local package
+# 学术写作 Benchmark Skill · local package
 
 本目录提供一个可加载的学术写作 Benchmark Skill 及其通用资源。它要求运行时读取实际 `/input/case.json`、`/input/task.md` 和题目资源，再生成可编辑产物、来源映射、修改记录、不确定性和 `result.json`。目录不包含固定案例答案或预先生成的正式测评结果。
 
