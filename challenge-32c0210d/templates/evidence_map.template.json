@@ -1,0 +1,13 @@
+[
+  {
+    "claim_id": "CL-001",
+    "claim_type": "number | term | method | result | limitation | structure",
+    "text_or_summary": "<claim or structural fact>",
+    "source_path": "<relative source path>",
+    "locator": "<section, paragraph, table, figure or page>",
+    "exact_quote": "<verbatim quote or empty only for a structural fact>",
+    "input_block_ids": ["<block-id>"],
+    "status": "supported | conflict | unverified | structural",
+    "notes": "<why the locator supports or limits this row>"
+  }
+]

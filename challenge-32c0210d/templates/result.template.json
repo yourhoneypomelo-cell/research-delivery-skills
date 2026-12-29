@@ -1,0 +1,20 @@
+{
+  "case_id": "<copy exactly from /input/case.json>",
+  "status": "ready | partial | blocked",
+  "deliverable": ["manuscript/revised/<editable-file>"],
+  "preserved_facts": {
+    "source_inventory": "evidence/source_inventory.json",
+    "summary": "All numbers, conditions, terms and citations are source-grounded or marked unresolved."
+  },
+  "evidence_map": "evidence/evidence_map.json",
+  "change_log": "records/change_log.json",
+  "uncertainty": [],
+  "human_confirmation": [],
+  "records": {
+    "import_receipt": "records/import_receipt.json",
+    "rollback_reapply": "records/rollback_reapply.json",
+    "consistency_audit": "records/consistency_audit.json",
+    "output_manifest": "records/output_manifest.json"
+  },
+  "notes": "This template is a schema example, not a case answer."
+}

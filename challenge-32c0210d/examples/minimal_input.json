@@ -1,0 +1,11 @@
+{
+  "case_id": "EXAMPLE-ONLY",
+  "task_instruction": "Illustrative interface only. Read the actual case in the evaluator.",
+  "output_contract": {
+    "case_id": "copy exactly",
+    "deliverable": "editable artifact",
+    "preserved_facts": "source-grounded facts",
+    "evidence_map": "claim locators",
+    "change_log": "revision records"
+  }
+}

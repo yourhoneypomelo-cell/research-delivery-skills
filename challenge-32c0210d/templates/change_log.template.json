@@ -1,0 +1,16 @@
+[
+  {
+    "change_id": "CH-001",
+    "target_id": "<work-order target>",
+    "block_id": "<stable block id>",
+    "operation": "editorial_annotation | reject | needs_confirmation",
+    "decision": "accepted | rejected | needs_human_confirmation",
+    "original_hash": "<sha256>",
+    "revised_hash": "<sha256 or unchanged hash>",
+    "source_refs": ["CL-001"],
+    "reason": "<source-grounded reason>",
+    "downstream_checks": ["<block or check id>"],
+    "rollback_status": "passed | unchanged | blocked",
+    "human_confirmation": "none | required | recorded"
+  }
+]
