@@ -1,0 +1,16 @@
+{
+  "case_id": "EXAMPLE-ONLY",
+  "status": "success",
+  "editable_source": {"path": "presentation.pptx", "format": "pptx", "editable": true},
+  "export_artifact": {"path": "presentation.pdf", "format": "pdf", "derived_from": "presentation.pptx"},
+  "content_map": {"path": "content_map.json", "slide_count": 8},
+  "compliance_checks": {
+    "slide_count_matches": true,
+    "template_inherited": true,
+    "editable_source_valid": true,
+    "pdf_export_valid": true,
+    "content_map_complete": true,
+    "render_check": "passed"
+  },
+  "exceptions": []
+}

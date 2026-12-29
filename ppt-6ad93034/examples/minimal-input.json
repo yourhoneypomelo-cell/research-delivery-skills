@@ -1,0 +1,10 @@
+{
+  "case_id": "EXAMPLE-ONLY",
+  "mode": "adapt_starting_deck",
+  "audience": "research group",
+  "requested_slide_count": 8,
+  "template": "artifacts/target-template.pptx",
+  "starting_deck": "artifacts/starting-deck.pptx",
+  "material": "material.json",
+  "workorder": "artifacts/slide-workorder.json"
+}

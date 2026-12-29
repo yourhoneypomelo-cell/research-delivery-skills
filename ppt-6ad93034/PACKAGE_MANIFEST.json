@@ -1,0 +1,44 @@
+{
+  "package": "academic-evidence-slides",
+  "challenge_id": "ppt-6ad93034",
+  "generated_locally": true,
+  "github_url": "https://github.com/yourhoneypomelo-cell/research-delivery-skills/tree/batch20-20261230-ppt-6ad93034",
+  "repository_relative_path": "ppt-6ad93034",
+  "files": [
+    {
+      "path": "examples/minimal-input.json",
+      "size": 306,
+      "sha256": "dc43c596a90d3e43e30708af85a24262cd3d8bd8d8b91f48bd580f35ee96d715"
+    },
+    {
+      "path": "examples/minimal-output.json",
+      "size": 556,
+      "sha256": "fc71b3d1a58df7ae9d5064face361e5bf270180e2130b006c04ee15d8711aa14"
+    },
+    {
+      "path": "GITHUB_URL.txt",
+      "size": 113,
+      "sha256": "7809c9ce83e6420fbcd5d1605620813c3a0534697f344892b79a0221c7ab2b74"
+    },
+    {
+      "path": "SKILL.md",
+      "size": 12979,
+      "sha256": "3deecee0b073602854bb3ac5a8aa3d2a0eb8b0430cd184ba0785fad1fa881d18"
+    },
+    {
+      "path": "SUBMISSION.md",
+      "size": 2199,
+      "sha256": "ab37cc4578251bd9114f0f7ff091ee35c6150f78666ec1fda85d4f70791b7fc8"
+    },
+    {
+      "path": "tools/validate_outputs.py",
+      "size": 5562,
+      "sha256": "efeb0e61ebe837c37ca39c0836a499a20ad0cec0d1940aa4c2e15db2ec981cda"
+    },
+    {
+      "path": "tools/validate_package.py",
+      "size": 2294,
+      "sha256": "63e00daf2bd70543f339b94df7b17921df99665472fc934c24febddacf08ee11"
+    }
+  ]
+}
