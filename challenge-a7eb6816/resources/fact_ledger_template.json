@@ -1,0 +1,21 @@
+{
+  "case_id": "",
+  "source_files": [],
+  "entries": [
+    {
+      "id": "CLAIM-01",
+      "kind": "claim",
+      "source_file": "relative/path",
+      "location": "page, paragraph, heading, table, or cell",
+      "source_text": "short exact excerpt or normalized statement",
+      "normalized": "one sentence that preserves scope",
+      "numbers_units": [],
+      "claim_strength": "observed|association|preliminary|causal|limitation|definition|method|implication",
+      "required_in_target": true,
+      "target_refs": ["P-01"],
+      "status": "retained|compressed|omitted_with_reason|needs_confirmation"
+    }
+  ],
+  "conflicts": [],
+  "unresolved_questions": []
+}

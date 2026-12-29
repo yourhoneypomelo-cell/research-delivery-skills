@@ -1,0 +1,33 @@
+{
+  "case_id": "",
+  "audience": {
+    "who": "",
+    "knowledge_level": "",
+    "reading_goal": "",
+    "language": ""
+  },
+  "genre": {
+    "name": "",
+    "voice": "",
+    "structure": [],
+    "length_limit": null,
+    "format": ""
+  },
+  "preservation_policy": {
+    "must_keep": ["key result", "comparison baseline", "sample or population", "methods boundary", "uncertainty", "sources"],
+    "compress": [],
+    "omit_with_reason": []
+  },
+  "terminology": [
+    {
+      "canonical": "",
+      "first_expansion": "",
+      "allowed_short_forms": [],
+      "forbidden_or_ambiguous_forms": [],
+      "source_ids": []
+    }
+  ],
+  "claim_strength_mapping": [],
+  "constraints": [],
+  "open_questions": []
+}
