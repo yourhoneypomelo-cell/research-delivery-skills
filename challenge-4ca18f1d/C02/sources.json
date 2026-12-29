@@ -1,0 +1,92 @@
+{
+  "sources": [
+    {
+      "source_id": "missing-c02-materials-LICENSES.md",
+      "work_id": null,
+      "title": "materials/LICENSES.md",
+      "language": null,
+      "link": null,
+      "read_scope": "none",
+      "status": "missing",
+      "excerpts": [],
+      "note": "The verified public dataset did not include this referenced material path."
+    },
+    {
+      "source_id": "missing-c02-materials-brief.json",
+      "work_id": null,
+      "title": "materials/brief.json",
+      "language": null,
+      "link": null,
+      "read_scope": "none",
+      "status": "missing",
+      "excerpts": [],
+      "note": "The verified public dataset did not include this referenced material path."
+    },
+    {
+      "source_id": "missing-c02-materials-change-requests.json",
+      "work_id": null,
+      "title": "materials/change-requests.json",
+      "language": null,
+      "link": null,
+      "read_scope": "none",
+      "status": "missing",
+      "excerpts": [],
+      "note": "The verified public dataset did not include this referenced material path."
+    },
+    {
+      "source_id": "missing-c02-materials-existing-evidence.json",
+      "work_id": null,
+      "title": "materials/existing-evidence.json",
+      "language": null,
+      "link": null,
+      "read_scope": "none",
+      "status": "missing",
+      "excerpts": [],
+      "note": "The verified public dataset did not include this referenced material path."
+    },
+    {
+      "source_id": "missing-c02-materials-existing-library.json",
+      "work_id": null,
+      "title": "materials/existing-library.json",
+      "language": null,
+      "link": null,
+      "read_scope": "none",
+      "status": "missing",
+      "excerpts": [],
+      "note": "The verified public dataset did not include this referenced material path."
+    },
+    {
+      "source_id": "missing-c02-materials-manifest.sha256",
+      "work_id": null,
+      "title": "materials/manifest.sha256",
+      "language": null,
+      "link": null,
+      "read_scope": "none",
+      "status": "missing",
+      "excerpts": [],
+      "note": "The verified public dataset did not include this referenced material path."
+    },
+    {
+      "source_id": "missing-c02-materials-source-cards-",
+      "work_id": null,
+      "title": "materials/source-cards/",
+      "language": null,
+      "link": null,
+      "read_scope": "none",
+      "status": "missing",
+      "excerpts": [],
+      "note": "The verified public dataset did not include this referenced material path."
+    },
+    {
+      "source_id": "missing-c02-materials-sources.json",
+      "work_id": null,
+      "title": "materials/sources.json",
+      "language": null,
+      "link": null,
+      "read_scope": "none",
+      "status": "missing",
+      "excerpts": [],
+      "note": "The verified public dataset did not include this referenced material path."
+    }
+  ]
+}

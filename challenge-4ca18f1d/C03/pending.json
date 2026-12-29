@@ -1,0 +1,40 @@
+{
+  "terms": [
+    {
+      "term_id": "c03-pending-01",
+      "zh": "孔尺度与孔径分布",
+      "en": "pore size and pore-size distribution",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "Pore geometry and the distribution of pore widths or diameters.",
+      "usage_boundary": "Do not publish as collected until the supplied literature establishes the concept and the Chinese-English mapping.",
+      "aliases": [],
+      "evidence_ids": [],
+      "status": "pending",
+      "status_reason": "No referenced materials were present in the verified offline dataset. Terms are retained as pending and no literature quote is invented."
+    },
+    {
+      "term_id": "c03-pending-02",
+      "zh": "孔容与表面积",
+      "en": "pore volume and surface area",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "The volume accessible to a probe and the accessible surface area under a stated measurement method.",
+      "usage_boundary": "Do not publish as collected until the supplied literature establishes the concept and the Chinese-English mapping.",
+      "aliases": [],
+      "evidence_ids": [],
+      "status": "pending",
+      "status_reason": "No referenced materials were present in the verified offline dataset. Terms are retained as pending and no literature quote is invented."
+    },
+    {
+      "term_id": "c03-pending-03",
+      "zh": "吸附表征曲线",
+      "en": "adsorption characterization curve",
+      "subfield": "多孔材料的气体吸附与孔结构表征",
+      "definition": "A measured adsorption relation whose axes, adsorbate and conditions must be stated.",
+      "usage_boundary": "Do not publish as collected until the supplied literature establishes the concept and the Chinese-English mapping.",
+      "aliases": [],
+      "evidence_ids": [],
+      "status": "pending",
+      "status_reason": "No referenced materials were present in the verified offline dataset. Terms are retained as pending and no literature quote is invented."
+    }
+  ]
+}

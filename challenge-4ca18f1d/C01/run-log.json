@@ -1,0 +1,28 @@
+{
+  "case_id": "C01",
+  "mode": "audit",
+  "model": "gpt-6.3-astra",
+  "tool": "offline Python 3.11 builder",
+  "network": false,
+  "started_at": "2026-12-29T20:48:43.215705+00:00",
+  "finished_at": "2026-12-29T20:48:43.215705+00:00",
+  "input": "challenges\\challenge-4ca18f1d\\local-4ca18f1d\\case_inputs\\C01\\input.json",
+  "data_root": ".tmp\\bohrium-play\\data\\challenge-4ca18f1d\\local-4ca18f1d\\d01\\resources",
+  "materials_found": [],
+  "materials_missing": [
+    "materials/LICENSES.md",
+    "materials/brief.json",
+    "materials/change-requests.json",
+    "materials/existing-evidence.json",
+    "materials/existing-library.json",
+    "materials/manifest.sha256",
+    "materials/source-cards/",
+    "materials/sources.json"
+  ],
+  "human_revision": null,
+  "github_url": "https://github.com/yourhoneypomelo-cell/research-delivery-skills/tree/batch20-20261230-challenge-4ca18f1d",
+  "known_limitations": [
+    "No referenced materials were present in the verified offline dataset. Terms are retained as pending and no literature quote is invented.",
+    "The public branch URL is recorded. The requested GitHub publication CSV was not present in the reference repository, and no extra repository-relative path is asserted."
+  ]
+}
