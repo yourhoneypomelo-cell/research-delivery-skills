@@ -1,0 +1,13 @@
+{
+  "case_id": "",
+  "status": "needs_review",
+  "objective": "",
+  "artifacts": [],
+  "sources": [],
+  "changes": [],
+  "checks": [],
+  "uncertainty": [],
+  "human_confirmation": [],
+  "runtime": {"tool_versions": [], "commands": [], "input_hashes": {}},
+  "output_contract": {}
+}

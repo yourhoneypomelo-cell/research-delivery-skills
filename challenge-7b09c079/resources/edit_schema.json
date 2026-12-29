@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Live manuscript edit ledger",
+  "type": "object",
+  "required": ["edits"],
+  "properties": {
+    "edits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["operation_id", "before", "after", "kind", "reason"],
+        "properties": {
+          "operation_id": {"type": "string", "minLength": 1},
+          "location": {"type": ["string", "null"]},
+          "before": {"type": "string", "minLength": 1},
+          "after": {"type": "string"},
+          "kind": {"enum": ["content", "formatting", "reference", "structure", "conversion"]},
+          "reason": {"type": "string", "minLength": 1},
+          "source_ids": {"type": "array", "items": {"type": "string"}},
+          "decision": {"enum": ["accept", "reject"]},
+          "review_status": {"enum": ["accepted", "needs_human_review"]}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": false
+}
