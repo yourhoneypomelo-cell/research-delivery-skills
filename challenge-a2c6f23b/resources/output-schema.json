@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["case_id", "status", "deliverable", "evidence_map", "change_log", "uncertainties"],
+  "additionalProperties": true,
+  "properties": {
+    "case_id": {"type": "string", "minLength": 1},
+    "status": {"type": "string", "enum": ["complete", "partial", "blocked"]},
+    "deliverable": {
+      "type": "object",
+      "required": ["files", "summary"],
+      "properties": {
+        "files": {"type": "array", "items": {"type": "string"}},
+        "summary": {"type": "string"},
+        "format": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "evidence_map": {"type": "array"},
+    "change_log": {"type": "array"},
+    "uncertainties": {"type": "array"}
+  }
+}
