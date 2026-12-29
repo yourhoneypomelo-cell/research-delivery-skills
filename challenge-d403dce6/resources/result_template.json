@@ -1,0 +1,18 @@
+{
+  "case_id": "",
+  "status": "needs_review",
+  "objective": "",
+  "deliverable": "grant_draft.md",
+  "preserved_facts": [],
+  "evidence_map": "evidence_map.json",
+  "change_log": "change_log.json",
+  "artifacts": [],
+  "checks": [],
+  "uncertainty": [],
+  "human_confirmation": [],
+  "runtime": {
+    "input_hashes": {},
+    "tool_versions": [],
+    "commands": []
+  }
+}

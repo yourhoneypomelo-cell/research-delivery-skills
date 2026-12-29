@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Grant proposal evidence ledger",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["evidence_id", "claim", "status", "source_file", "locator", "allowed_use"],
+    "properties": {
+      "evidence_id": {"type": "string", "pattern": "^E-[0-9]{3,}$"},
+      "claim": {"type": "string", "minLength": 1},
+      "status": {"enum": ["observed", "derived", "proposed", "missing", "conflict"]},
+      "source_file": {"type": "string"},
+      "locator": {"type": "string"},
+      "quote_or_hash": {"type": "string"},
+      "allowed_use": {
+        "type": "string",
+        "enum": ["background", "question", "goal", "content", "innovation", "route", "foundation", "limit"]
+      },
+      "notes": {"type": "string"}
+    },
+    "additionalProperties": true
+  }
+}
