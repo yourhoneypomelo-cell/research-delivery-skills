@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence-grounded claim ledger",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["claim_id", "claim_text", "support", "evidence_strength", "source_ids", "approved_wording"],
+    "properties": {
+      "claim_id": {"type": "string", "pattern": "^C[0-9]{3,}$"},
+      "claim_text": {"type": "string", "minLength": 1},
+      "claim_type": {"type": "string"},
+      "population_or_scope": {},
+      "draft_location": {"type": "string"},
+      "source_ids": {"type": "array", "items": {"type": "string", "pattern": "^S[0-9]{3,}$"}},
+      "support": {"enum": ["direct", "partial", "contradictory", "unavailable"]},
+      "evidence_strength": {"enum": ["E0", "E1", "E2", "E3", "E4"]},
+      "strength_reason": {"type": "string"},
+      "uncertainty_ids": {"type": "array", "items": {"type": "string"}},
+      "approved_wording": {"type": "string", "minLength": 1}
+    },
+    "additionalProperties": true
+  }
+}

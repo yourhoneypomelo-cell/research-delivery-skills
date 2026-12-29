@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Claim to source evidence matrix",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["claim_id", "source_id", "locator", "excerpt", "support_relation", "judgment_reason", "verified_from_material"],
+    "properties": {
+      "claim_id": {"type": "string", "pattern": "^C[0-9]{3,}$"},
+      "source_id": {"type": "string", "pattern": "^S[0-9]{3,}$"},
+      "locator": {"type": "string", "minLength": 1},
+      "excerpt": {"type": "string"},
+      "support_relation": {"enum": ["direct", "partial", "contradicts", "context_only", "not_found"]},
+      "scope_match": {"enum": ["full", "narrower", "broader", "unclear"]},
+      "design_or_provenance": {"type": "string"},
+      "judgment_reason": {"type": "string", "minLength": 1},
+      "verified_from_material": {"const": true}
+    },
+    "additionalProperties": true
+  }
+}
