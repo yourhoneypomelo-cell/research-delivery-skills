@@ -1,0 +1,14 @@
+﻿{
+  "case_id": "",
+  "status": "partial",
+  "objective": "",
+  "artifacts": [],
+  "sources": [],
+  "observations": {"path": "observations.json", "count": 0},
+  "claims": {"path": "claims.json", "count": 0},
+  "changes": [],
+  "checks": [],
+  "uncertainty": [],
+  "human_confirmation": [],
+  "runtime": {"tool_versions": [], "commands": [], "input_hashes": {}}
+}

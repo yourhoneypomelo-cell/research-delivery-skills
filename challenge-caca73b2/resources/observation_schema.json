@@ -1,0 +1,21 @@
+﻿{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["observation_id", "source_ids", "location", "kind", "extraction", "confidence"],
+  "properties": {
+    "observation_id": {"type": "string"},
+    "source_ids": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "location": {"type": "string"},
+    "kind": {"enum": ["value", "direction", "comparison", "statistic", "unit", "error_bar", "negative_result", "design"]},
+    "label": {"type": ["string", "null"]},
+    "value": {},
+    "unit": {"type": ["string", "null"]},
+    "uncertainty": {"type": ["string", "null"]},
+    "comparison": {},
+    "extraction": {"enum": ["read_from_table", "read_from_figure", "quoted_text", "calculated_from_supplied_values"]},
+    "calculation": {},
+    "confidence": {"enum": ["high", "medium", "low", "unreadable"]},
+    "notes": {"type": ["string", "null"]}
+  },
+  "additionalProperties": true
+}

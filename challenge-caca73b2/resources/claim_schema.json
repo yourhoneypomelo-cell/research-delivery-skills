@@ -1,0 +1,18 @@
+﻿{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["claim_id", "section", "text", "type", "evidence_ids", "support", "strength", "status"],
+  "properties": {
+    "claim_id": {"type": "string"},
+    "section": {"enum": ["results", "discussion", "limitations"]},
+    "text": {"type": "string", "minLength": 1},
+    "type": {"enum": ["observation", "comparison", "statistical", "interpretation", "literature_relation", "limitation", "method"]},
+    "evidence_ids": {"type": "array", "items": {"type": "string"}},
+    "source_ids": {"type": "array", "items": {"type": "string"}},
+    "support": {"enum": ["direct", "calculated", "contextual", "hypothesis", "unsupported"]},
+    "strength": {"enum": ["descriptive", "associated", "predictive", "causal"]},
+    "qualifier": {"type": ["string", "null"]},
+    "status": {"enum": ["supported", "needs_review", "withheld"]}
+  },
+  "additionalProperties": true
+}
