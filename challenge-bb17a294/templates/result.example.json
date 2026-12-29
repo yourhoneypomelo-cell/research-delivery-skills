@@ -1,0 +1,38 @@
+{
+  "case_id": "example-case-id",
+  "status": "complete",
+  "deliverables": [
+    {
+      "path": "deliverable.md",
+      "kind": "editable",
+      "sha256": "measured-after-write"
+    }
+  ],
+  "source_manifest": "../work/inventory.json",
+  "terminology": [],
+  "evidence_map": [],
+  "alignment": {
+    "segments": 0,
+    "aligned": 0,
+    "unresolved": []
+  },
+  "numeric_checks": {
+    "checked": 0,
+    "passed": 0,
+    "unresolved": []
+  },
+  "citation_checks": {
+    "checked": 0,
+    "passed": 0,
+    "unresolved": []
+  },
+  "change_log": [],
+  "uncertainty": [],
+  "human_confirmation": [],
+  "checks": [],
+  "reproducibility": {
+    "commands": [],
+    "tool_versions": [],
+    "input_hashes": {}
+  }
+}
