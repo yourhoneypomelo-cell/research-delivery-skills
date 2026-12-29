@@ -1,18 +1,17 @@
-# Change log
+# 事实与逐段修改清单
 
-Record material changes in the target artifact. Keep the source location precise enough for the
-author to check it without searching the whole manuscript.
+按稿件复用以下四张表。短稿也可用 README 中的 JSON 字段一次填写，由组稿工具生成对应清单。
 
-| Change ID | Target paragraph | Operation | Source IDs and location | Source or before summary | Target or after summary | Reason | Review state |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| CHG-01 | P-01 | retain / compress / reorder / translate / reframe / add-context | CLAIM-01, source.md#p4 |  |  |  | checked / needs confirmation |
+| 事实 ID | 原件与版本、精确位置 | 原意或短引 | 证据类型 | 对象、样本和分析分母 | 对照、条件、时间 | 指标、值、单位与误差 | 图表与引文 | 限制 | 必留与否 |
+|---|---|---|---|---|---|---|---|---|---|
 
-## Omitted or deferred material
+| 目标版本与段号 | 原位置和事实 ID | 改前要点 | 改后文字 | 改动动作 | 为谁改、为何改 | 保持的限定 | 待确认 |
+|---|---|---|---|---|---|---|---|
 
-| Source ID | Location | What was omitted or deferred | Reason | Human confirmation |
-| --- | --- | --- | --- | --- |
+| 原位置与事实 ID | 去向段号或删除 | 保留、压缩、合并、删除或暂缓 | 理由与影响 | 核对状态 |
+|---|---|---|---|---|
 
-## Conflicts and missing material
+| 疑点 | 冲突或缺失位置 | 不同版本原值与单位 | 采用的保守写法 | 作者要回答的具体问题 | 解决后需更新的段落和文件 |
+|---|---|---|---|---|---|
 
-| Issue ID | Source locations | Issue | Action in the draft | Resolution needed |
-| --- | --- | --- | --- | --- |
+一段多源时按主张列出各自出处。一条原句同时含结论、解释和限制时分开记录。重排后更新目标段号，不更换原始事实 ID。对无法映射的新句，区分无事实含义的衔接语、来源支持的解释、明确标注的建议和无依据的断言。最后一种应删去或列为问题。

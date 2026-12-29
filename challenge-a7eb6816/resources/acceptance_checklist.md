@@ -1,13 +1,15 @@
-# Acceptance checklist
+# 读取与交付检查
 
-Use this checklist after drafting and before setting `status` in `result.json`.
+## 按材料选方法
 
-- [ ] The target artifact is complete and editable, with the requested audience, genre, language, and length.
-- [ ] Every important result, comparison baseline, sample descriptor, unit, citation, figure, and table has a source ID.
-- [ ] The terminology table has one canonical form for each repeated concept and expands abbreviations when needed.
-- [ ] No target claim is stronger than its source claim. Limitations and uncertainty remain visible.
-- [ ] Every material paragraph has a source mapping and a recorded operation.
-- [ ] Omitted or compressed evidence has a reason. Conflicts and missing material have human-confirmation items.
-- [ ] `evidence_map.json`, `change_log.md`, and `result.json` use relative paths and agree with the delivered files.
-- [ ] `tools/validate_result.py` passes on the live `/input/case.json` and `/app/output`.
-- [ ] Any visual, conversion, or renderer check that could not run is marked `not_run` or `needs_review`.
+- JSON 或纯文本保留对象路径、行号和版本。表格记录工作表、行列标题、分母、脚注、缺失值和单位。先找描述原始材料的字段，再打开真实附件。样例与评分说明不能当作结果来源。
+- PDF 有文本层时用 `pdftotext -layout` 分页取文，遇多栏、负号、上下标、图表或统计符号时用 `pdftoppm` 渲染该页核对。扫描页用可用的本地 OCR 辅助，再对照图像。记录 PDF 页与印刷页的区别。没有可核实的读数时，用定性描述并标待确认。
+- DOCX 检查段落、表格、脚注、图注与修订层。幻灯片读形状内容、备注和坐标。要求 Office、幻灯片或图示时保留可编辑对象，可用已安装的 LibreOffice 无界面导出 PDF，再实际查看渲染页的截断、换行、字体和图文位置。环境缺工具时交付可用的编辑稿，报告缺少预览及受影响对象，不用改扩展名代替转换。
+
+## 回读
+
+1. 从源文到新稿，按必留清单逐一查存在、方向、分母、单位、误差、比较时点、方法和边界。反向从稿件每条数据与论断查原文，检查同一数是否误挂在别的组。核对引文与图号所指的内容，不能只比编号。
+2. `anchors.py` 接受一段或一份已提取的源文和对应稿件。返回新增或改变的数值单位组合及其目标行、缺失项及其源行、频次差异、风险词和若干长度统计。它识别常见中英文单位和图引，无法验证语义、复杂公式、完整量纲或合法换算。分段对照比把整篇原文作为词库更可靠。审查警告，不强求全部清零。
+3. 计数范围遵循题目。分别说明题名、标点、空白、图注、引文和附件是否计入。非空白字符含标点及 Markdown 标记，汉字单计，英文词数是启发式估计。若要求可见正文，先取渲染后可见的文本，再用指定计数器。不能把审校附录计进独立正文或以附录代替正文必留项。
+4. 找出首次出现的行话、长定语和无主语比较，改成读者容易复述的句子。检查开头回答了谁的问题、结尾保留了什么限制。确认读者能说出研究对象、发现、根据与不能推出的结论。
+5. 回读实际成品和 `result.json`。核对每个契约字段、原标识、语言、长度、章节、路径、可编辑性、内容一致性、证据、删改理由和作者问题。特殊结构按原字段逐项校验，默认 `verify.py` 不负责验证任意自定义结构。修订后再读一遍，并记录通过、未通过和未执行的项目。
