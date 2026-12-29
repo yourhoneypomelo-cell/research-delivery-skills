@@ -28,7 +28,7 @@ Skill 特别保护否定、模态、数字、单位、限制、阴性结果、�
 入口 frontmatter、文本文件类型、包内不含预制案例答案、结果包装字段以及忠实翻译、
 局部授权、版本切换和歧义澄清规则。题面列出的具体案例材料未随本地公开资源一同
 提供，因此没有声称运行过隐藏案例或编造案例分数。作品公开仓库根地址记录在
-`GITHUB_URL.txt`，使用现有的 research-delivery-skills/batch20-20261230-challenge-7817b701 仓库 URL；没有附加未经核实的 branch、commit
+`GITHUB_URL.txt`，使用现有的 https://github.com/yourhoneypomelo-cell/research-delivery-skills/tree/batch20-20261230-challenge-7817b701 仓库 URL；没有附加未经核实的 branch、commit
 或文件路径。
 
 
