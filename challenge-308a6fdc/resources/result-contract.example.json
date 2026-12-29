@@ -1,0 +1,18 @@
+{
+  "case_id": "EXAMPLE-NOT-A-TEST-CASE",
+  "deliverable": "manuscript.md",
+  "preserved_facts": "See evidence_map.md; do not add unsupported facts.",
+  "evidence_map": "evidence_map.md",
+  "change_log": "change_log.md",
+  "status": "complete",
+  "deliverables": ["manuscript.md", "evidence_map.md", "change_log.md", "review_checklist.md"],
+  "sources": [],
+  "uncertainty": [],
+  "manual_review": [],
+  "validation": {
+    "claims_total": 0,
+    "claims_supported": 0,
+    "claims_flagged": 0,
+    "citations_checked": 0
+  }
+}
