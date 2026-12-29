@@ -19,6 +19,9 @@ def main(argv=None) -> int:
         "examples/minimal-input.json",
         "examples/minimal-output.json",
         "tools/validate_outputs.py",
+        "tools/validate_package.py",
+        "scripts/talk.py",
+        "references/talk.md",
     ]
     errors = []
     for rel in required:

@@ -21,14 +21,24 @@
       "sha256": "7809c9ce83e6420fbcd5d1605620813c3a0534697f344892b79a0221c7ab2b74"
     },
     {
+      "path": "references/talk.md",
+      "size": 7717,
+      "sha256": "776f8d53430c83a47d590f0dc63e6467a76a1dd9abf4c1c139026200e9cfc563"
+    },
+    {
+      "path": "scripts/talk.py",
+      "size": 28752,
+      "sha256": "ab68ecbfe46b089fae802be665adebf76e3055ea87856dd00e9385464a4c5058"
+    },
+    {
       "path": "SKILL.md",
-      "size": 12979,
-      "sha256": "3deecee0b073602854bb3ac5a8aa3d2a0eb8b0430cd184ba0785fad1fa881d18"
+      "size": 13818,
+      "sha256": "3838bf00d5fada172f2579a86cb06fdd7ca4123d7b5b8f64580386921d188c15"
     },
     {
       "path": "SUBMISSION.md",
-      "size": 2199,
-      "sha256": "ab37cc4578251bd9114f0f7ff091ee35c6150f78666ec1fda85d4f70791b7fc8"
+      "size": 2545,
+      "sha256": "d51c429697f994055a263abafdd886797d14618c9fc62e7e7be8a4f0cae48dae"
     },
     {
       "path": "tools/validate_outputs.py",
@@ -37,8 +47,8 @@
     },
     {
       "path": "tools/validate_package.py",
-      "size": 2294,
-      "sha256": "63e00daf2bd70543f339b94df7b17921df99665472fc934c24febddacf08ee11"
+      "size": 2388,
+      "sha256": "d85d41f5b06d2cec8e9de43e5083ec72bacc4bb2bee26be2c975d18cecd9afec"
     }
   ]
 }

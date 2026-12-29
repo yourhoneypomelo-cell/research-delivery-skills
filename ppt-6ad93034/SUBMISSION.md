@@ -22,6 +22,11 @@ The bundled `tools/validate_outputs.py` performs a local structural check withou
 packages. It verifies the required result fields, PPTX package structure, measured slide count,
 PDF and preview presence, content-map coverage, and accidental credential strings.
 
+The package also includes the reusable `scripts/talk.py` and `references/talk.md` helper from the
+same research-delivery workflow. When the runtime has `python-pptx` and Pillow, it can inspect a
+real template or starting deck, apply an evidence-linked plan, write native notes, and attempt
+PDF and PNG rendering while retaining an audit record.
+
 ## Good effect
 
 The expected improvement is reproducible process quality. A baseline agent may produce a text

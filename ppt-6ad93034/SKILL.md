@@ -149,6 +149,22 @@ When the task requests a revision, make a new version in the case work directory
 changed, why it changed, and how to restore the previous version. Keep the prior editable deck
 untouched until the new version passes all checks.
 
+### Optional bundled PPTX helper
+
+When `python-pptx` and Pillow are available, the bundled `scripts/talk.py` provides a reproducible
+native workflow. Read `references/talk.md` first. Use
+
+```text
+python3 scripts/talk.py inspect /path/to/real-template-or-starter.pptx --full
+python3 scripts/talk.py build /app/work/<case_id>/talk.json /app/work/<case_id>/talk-v1 --render
+```
+
+The plan must be built from the actual case and source inventory. The helper preserves native
+objects, records a design fingerprint, writes speaker notes, checks slide bounds and source
+markers, and can attempt PDF and PNG rendering. Its audit is supporting evidence. Continue with
+the source, content-map, output-contract, and visual checks in this Skill. If a dependency or
+renderer is unavailable, follow the documented manual path and record the limitation.
+
 ### 4. Render and inspect
 
 Export the final editable deck to PDF with the provided office renderer or the documented native
