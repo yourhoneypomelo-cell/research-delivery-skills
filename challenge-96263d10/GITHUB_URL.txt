@@ -1,0 +1,8 @@
+Challenge branch publication
+
+https://github.com/yourhoneypomelo-cell/research-delivery-skills/tree/batch20-20261230-challenge-96263d10
+
+This URL identifies the independent branch tree for challenge-96263d10. The
+challenge files are kept under the challenge-96263d10 directory. The branch and
+commit are recorded in the local publication audit after the push. No Bohrium
+official send or upload is performed by this local run.
