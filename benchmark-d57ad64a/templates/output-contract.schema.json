@@ -1,0 +1,18 @@
+﻿{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Academic writing Skill result (recommended shape)",
+  "type": "object",
+  "required": ["case_id", "deliverable", "preserved_facts", "evidence_map", "change_log", "status", "sources", "uncertainty", "reproducibility"],
+  "properties": {
+    "case_id": {"type": "string", "minLength": 1},
+    "deliverable": {"description": "Path or structured description of the editable artifact"},
+    "preserved_facts": {"type": "array"},
+    "evidence_map": {"type": "array"},
+    "change_log": {"type": "array"},
+    "status": {"enum": ["complete", "partial", "blocked", "needs_human_confirmation"]},
+    "sources": {"type": "array"},
+    "uncertainty": {"type": "array"},
+    "reproducibility": {"type": "object"}
+  },
+  "additionalProperties": true
+}
