@@ -10,4 +10,4 @@
 
 ## 好效果
 
-本地验证已检查 `SKILL.md` 的 YAML frontmatter、必需的运行时路径和输出规则、禁止联网与禁止编造的约束，以及提交目录只含文本文件。当前下载的公共数据包含三份案例索引和公共输出契约，但没有 `materials/evidence.*` 与 `materials/outline.md` 的正文附件，因此无法在本地重放官方三案例内容，也没有编造成绩或案例答案。Skill 已明确在正式运行时读取这些实际附件，并在附件缺失时返回真实缺口。按照参考仓库 README 的独立目录约定，本题文件位于 `challenge-b54a152b/`，目标分支为 `batch20-20261230-challenge-b54a152b`，对应链接写在 `GITHUB_URL.txt`。该说明只描述本次发布结构，不把远端状态当成本地验证结果。
+本地验证已检查 `SKILL.md` 的 YAML frontmatter、必需的运行时路径和输出规则、禁止联网与禁止编造的约束，以及提交目录只含文本文件。当前下载的公共数据包含三份案例索引和公共输出契约，但没有 `materials/evidence.*` 与 `materials/outline.md` 的正文附件，因此无法在本地重放官方三案例内容，也没有编造成绩或案例答案。Skill 已明确在正式运行时读取这些实际附件，并在附件缺失时返回真实缺口。按照参考仓库 README 的独立目录约定，本题文件位于 `challenge-b54a152b/`，已经发布到分支 `batch20-20261230-challenge-b54a152b`。已核实的公开路径是 `https://github.com/yourhoneypomelo-cell/research-delivery-skills/tree/batch20-20261230-challenge-b54a152b/challenge-b54a152b`，并写入 `GITHUB_URL.txt`。没有补充未经核实的 branch、commit 或其他发布信息。
