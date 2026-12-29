@@ -8,7 +8,7 @@ Use one row per requirement. Keep the evidence location and the observed value t
 - [ ] Task instructions read to the final line
 - [ ] All input files inventoried with size, MIME, and SHA-256
 - [ ] Manuscript, target template, supplements, fonts, and auxiliary files identified
-- [ ] Tool versions and unavailable tools recorded
+- [ ] Tool versions and missing capabilities recorded
 
 ## Template specification
 

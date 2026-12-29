@@ -1,9 +1,9 @@
-# challenge-96263d10 local delivery
+# challenge-96263d10 academic template Skill
 
-This branch contains the local Skill package for challenge-96263d10 under the `challenge-96263d10/` directory.
+This branch contains the local Skill package for Bohrium challenge `challenge-96263d10` under the isolated `challenge-96263d10/` directory.
 
-Repository branch tree
+Start with [`SKILL.md`](SKILL.md). The evaluator-facing package keeps that file at the package root. The reusable checklist, result template, and local structural validator are under `resources/` and `tools/`.
 
-https://github.com/yourhoneypomelo-cell/research-delivery-skills/tree/batch20-20261230-challenge-96263d10
+The Skill reads live case materials, extracts measurable template rules, adapts an editable manuscript, preserves provenance and change records, checks content and cross-reference fidelity, and reports uncertainty. It does not contain prepared answers for fixed evaluator cases.
 
-The package was built and checked locally. The branch commit and push result are recorded in `evidence/github_publish_audit.json` in the workspace run. This delivery does not perform a Bohrium official send or upload.
+The branch tree URL is recorded in [`GITHUB_URL.txt`](GITHUB_URL.txt). This branch is isolated from `main` and other challenge branches. Local package verification and the official Bohrium attempt are tracked separately by the run that owns this challenge.
