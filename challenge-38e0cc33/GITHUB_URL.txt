@@ -1,0 +1,7 @@
+Repository URL
+https://github.com/yourhoneypomelo-cell/research-delivery-skills/tree/batch20-20261230-challenge-38e0cc33
+
+This URL identifies the challenge-specific branch for challenge-38e0cc33.
+The branch name is the requested isolated challenge branch.
+No commit hash or additional published file path is asserted here.
+The repository URL is provenance context and is not a Bohrium upload target.
