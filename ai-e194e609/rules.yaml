@@ -1,0 +1,35 @@
+version: 1
+name: faithful-scientific-rewriter
+input:
+  accepted: [docx]
+  fixed_target_ids: [E01, E02, E03, E04, E05, E06, E07, E08]
+  public_target_ids: [E01, E02, E03, E04, E05, E06, E07, E08, E09]
+  read_only_context: true
+  include_native_comments: true
+  include_tables: true
+scope:
+  editable: numbered_highlighted_paragraphs_only
+  locked: unnumbered_paragraphs_and_locked_spans
+  external_fact_checking: forbidden
+output:
+  outer_fields: [case_id, result, evidence, status, uncertainties]
+  target_fields: [id, source_location, replacement, checklist]
+  checklist_fields:
+    - facts_objects_data
+    - research_status
+    - conditions_scope
+    - methods_directions
+    - evidence_and_citation
+    - claim_strength
+    - edit_goal
+    - source_anchor
+    - notes
+  status_values: [成功, 部分完成, 无法判断, 失败]
+policy:
+  preserve_research_state: true
+  preserve_citation_ownership: true
+  preserve_claim_strength: true
+  preserve_comparison_direction: true
+  allow_c01_e01_unchanged_with_reason: true
+  invent_missing_source_text: false
+  include_credentials: false
